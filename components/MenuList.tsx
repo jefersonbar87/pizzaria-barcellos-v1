@@ -213,7 +213,7 @@ const MenuList: React.FC<MenuListProps> = ({ products, onAddToCart, isOpen, prom
           {/* Mantive o título "EM DESTAQUE" com px-4 para ele não ficar colado na borda da tela */}
           <div className="flex items-center gap-4 mb-6 px-4">
             <h3 className="text-2xl font-black uppercase tracking-tighter border-l-4 border-orange-500 pl-4 flex items-center gap-2 text-white">
-              <Flame className="text-orange-500" fill="currentColor" size={24} /> EM DESTAQUE
+              <Flame className="text-orange-500" fill="currentColor" size={24} /> INFORMATIVO
             </h3>
             <div className="h-px flex-grow bg-zinc-800"></div>
           </div>

@@ -459,7 +459,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     category: 'Bebida',
     image: 'https://objectstorage.sa-saopaulo-1.oraclecloud.com/n/grodnkjmhsk8/b/fotos-pizzaria/o/coca-cola-600ml.png',
     available: true,
-    stock: 0,
+    stock: 10,
   },
   {
     id: '6owerMAP39',
@@ -469,7 +469,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     category: 'Bebida',
     image: 'https://objectstorage.sa-saopaulo-1.oraclecloud.com/n/grodnkjmhsk8/b/fotos-pizzaria/o/cocacola600mlzero.avif',
     available: true,
-    stock: 0,
+    stock: 10,
   },
   {
     id: 'gelarknsq',
@@ -688,10 +688,10 @@ export const INITIAL_SETTINGS: AppSettings = {
     },
     {
       id: 'infor-6', // Entre aspas para ser uma string
-      active: false, // AQUI VC ATIVA E DESATIVA
+      active: true, // AQUI VC ATIVA E DESATIVA
       isClickable: false, // AQUI VC ATIVA O VALOR
-      title: 'PIZZA PEPPERONI',
-      image: 'https://objectstorage.sa-saopaulo-1.oraclecloud.com/n/grodnkjmhsk8/b/fotos-pizzaria/o/cartazpepperoni.avif', // Link da imagem que criamos
+      title: 'sabores',
+      image: 'https://objectstorage.sa-saopaulo-1.oraclecloud.com/n/grodnkjmhsk8/b/fotos-pizzaria/o/sabores.avif', // Link da imagem que criamos
       price: 129.90,
       freeDelivery: false, // SELO DE ENTREGA GRATIS
       description: 'Aqui você leva 12 pedaços + 1 Coroa Sabores 2L GRÁTIS!'
