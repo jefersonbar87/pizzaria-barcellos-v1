@@ -456,7 +456,7 @@ const App: React.FC = () => {
               <h5 className="text-red-600 font-black text-[10px] uppercase tracking-[0.3em]">Formas de Pagamento</h5>
               <div className="flex justify-center md:justify-start">
                 <img 
-                  src="https://objectstorage.sa-saopaulo-1.oraclecloud.com/n/grodnkjmhsk8/b/fotos-pizzaria/o/cartoes.jpeg" 
+                  src="https://objectstorage.sa-saopaulo-1.oraclecloud.com/n/grodnkjmhsk8/b/fotos-pizzaria/o/cartoes.avif" 
                   alt="Formas de Pagamento" 
                   className="w-64 md:w-72 h-auto object-contain rounded-md"
                 />

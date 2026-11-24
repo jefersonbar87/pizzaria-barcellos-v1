@@ -44,7 +44,7 @@ const TIDA_FAQ: TidaFAQItem[] = [
   // 🌟 NOVO 5: Ticket / Vale Refeição (Lecard)
   {
     keywords: ['ticket', 'vale refeição', 'vale-refeição', 'vale alimentação', 'vr', 'va', 'alelo', 'sodexo', 'ticket restaurante', 'lecard', 'vale'],
-    answer: 'Siiim! Aceitamos vale, mas no momento estamos trabalhando apenas com a bandeira Lecard, tá bom? 🥰'
+    answer: 'Siiim! Aceitamos vale, mas no momento estamos trabalhando apenas com a bandeira Lecard, Up e VR tá bom? 🥰'
   }
   ];
 

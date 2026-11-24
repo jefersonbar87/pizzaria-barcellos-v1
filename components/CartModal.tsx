@@ -511,6 +511,18 @@ const CartModal: React.FC<CartModalProps> = ({ isOpen, onClose, items, onRemove,
                     >
                       VR
                     </button>
+
+                    <button
+                      type="button"
+                      onClick={() => setFormData({ ...formData, paymentMethod: 'Vale-Refeição - Up' })}
+                      className={`w-full p-4 rounded-2xl border-2 transition flex justify-center items-center gap-2 font-black uppercase tracking-widest text-sm ${
+                        formData.paymentMethod === 'Vale-Refeição - Up'
+                          ? 'border-red-600 bg-red-600 text-white shadow-lg shadow-red-600/20'
+                          : 'border-zinc-800 bg-zinc-900/50 text-zinc-400 hover:border-zinc-700 hover:text-white'
+                      }`}
+                    >
+                      Up
+                    </button>
                     
                   </div>
                 </div>

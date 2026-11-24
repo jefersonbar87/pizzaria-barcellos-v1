@@ -628,7 +628,7 @@ export const INITIAL_SETTINGS: AppSettings = {
     },
     {
       id: 'infor-0', // Entre aspas para ser uma string
-      active: true, // AQUI VC ATIVA E DESATIVA
+      active: false, // AQUI VC ATIVA E DESATIVA
       isClickable: false, // AQUI VC ATIVA O VALOR
       title: 'Informativo VR',
       image: 'https://objectstorage.sa-saopaulo-1.oraclecloud.com/n/grodnkjmhsk8/b/fotos-pizzaria/o/infor_vr.avif', // Link da imagem que criamos
@@ -638,7 +638,7 @@ export const INITIAL_SETTINGS: AppSettings = {
     },
     {
       id: 'infor-1', // Entre aspas para ser uma string
-      active: true, // AQUI VC ATIVA E DESATIVA
+      active: false, // AQUI VC ATIVA E DESATIVA
       isClickable: false, // AQUI VC ATIVA O VALOR
       title: 'Cartão LeCard',
       image: 'https://objectstorage.sa-saopaulo-1.oraclecloud.com/n/grodnkjmhsk8/b/fotos-pizzaria/o/cartaolecard.avif', // Link da imagem que criamos
@@ -648,10 +648,10 @@ export const INITIAL_SETTINGS: AppSettings = {
     },
     {
       id: 'infor-2', // Entre aspas para ser uma string
-      active: false, // AQUI VC ATIVA E DESATIVA
+      active: true, // AQUI VC ATIVA E DESATIVA
       isClickable: false, // AQUI VC ATIVA O VALOR
       title: 'PIZZA DE CAMARÃO',
-      image: 'https://objectstorage.sa-saopaulo-1.oraclecloud.com/n/grodnkjmhsk8/b/fotos-pizzaria/o/cartazcamarao.avif', // Link da imagem que criamos
+      image: 'https://objectstorage.sa-saopaulo-1.oraclecloud.com/n/grodnkjmhsk8/b/fotos-pizzaria/o/valesaceitos.avif', // Link da imagem que criamos
       price: 129.90,
       freeDelivery: false, // SELO DE ENTREGA GRATIS
       description: 'Aqui você leva 12 pedaços + 1 Coroa Sabores 2L GRÁTIS!'
