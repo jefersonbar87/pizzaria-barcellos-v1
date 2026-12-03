@@ -398,7 +398,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     category: 'Bebida',
     image: 'https://objectstorage.sa-saopaulo-1.oraclecloud.com/n/grodnkjmhsk8/b/fotos-pizzaria/o/coca-cola.png',
     available: true,
-    stock: 10,
+    stock: 0,
   },
   {
     id: 'oy41mu42y',
@@ -408,7 +408,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     category: 'Bebida',
     image: 'https://objectstorage.sa-saopaulo-1.oraclecloud.com/n/grodnkjmhsk8/b/fotos-pizzaria/o/cocazero.jpg',
     available: true,
-    stock: 10,
+    stock: 0,
   },
   {
     id: 'ab41mss9y',
@@ -539,7 +539,7 @@ export const INITIAL_PRODUCTS: Product[] = [
     category: 'Bebida',
     image: 'https://objectstorage.sa-saopaulo-1.oraclecloud.com/n/grodnkjmhsk8/b/fotos-pizzaria/o/guarana-coroa-1.5L.avif',
     available: true,
-    stock: 10,
+    stock: 0,
   }
 ];
 
