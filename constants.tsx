@@ -547,7 +547,7 @@ export const INITIAL_PRODUCTS: Product[] = [
 // Mude para 'auto' para o robô abrir sozinho no horário
 // Mude para 'open' para forçar o site a ficar ABERTO
 // Mude para 'closed' para forçar o site a ficar FECHADO
-const MANUAL_CONTROL = 'auto' as 'auto' | 'open' | 'closed'; // AQUI VOCE ABRE E FECHA A PAGINA
+const MANUAL_CONTROL = 'closed' as 'auto' | 'open' | 'closed'; // AQUI VOCE ABRE E FECHA A PAGINA
 
 // 2. Lógica de horário automática
 const checkAutomaticOpening = () => {
@@ -592,7 +592,7 @@ export const INITIAL_SETTINGS: AppSettings = {
       checkAutomaticOpening(),
 
   closedMode: 'hide-menu',
-  closeMessage: 'Olá cliente, nesse momento estamos fechados devido ao horário, mas você pode agendar seu pedido no botão de agendamento logo acima!.',
+  closeMessage: 'AVISO IMPORTANTE! NÃO TEREMOS EXPEDIENTE NOS DIAS 19/12 E 31/12, NOS OUTROS DIAS ESTAREMOS ABERTOS NORMALMENTE.',
   neighborhoods: INITIAL_NEIGHBORHOODS,
   blockedNeighborhoods: 'Bagueira, Rio Quartel, Guaxe, Povoação, Bebedouro, Residencial Rio Doce, Bairro Perigoso, Invasão, Pontal do Ipiranga, Regência',
   defaultDeliveryFee: 4,
